@@ -2,8 +2,8 @@
 
 | Field | Details |
 |---|---|
-| **Name** | `<YourName>` |
-| **Roll Number** | `<RollNo>` |
+| **Name** | `Niraj Kumar Modi` |
+| **Roll Number** | `RU-25-10828` |
 | **Database Platform** | MySQL 8.0 (tested on 8.0.46), run from MySQL Workbench 8.0 |
 
 ## Practicals Attempted (exactly 2 per unit)
